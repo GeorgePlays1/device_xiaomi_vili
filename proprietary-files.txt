@@ -26,3 +26,11 @@ vendor/lib64/hw/vendor.xiaomi.hw.touchfeature@1.0-impl.so
 vendor/lib64/sensors.touch.detect.so
 vendor/lib/modules/5.4-gki/fts_touch_spi_k8.ko
 vendor/lib/modules/5.4-gki/xiaomi_touch.ko
+odm/etc/audio_policy_engine_configuration_mi.xml
+odm/etc/audio_policy_engine_default_stream_volumes_mi.xml
+odm/etc/audio_policy_engine_product_strategies_mi.xml
+odm/etc/audio_policy_engine_stream_volumes_mi.xml
+odm/etc/vintf/manifest_vili.xml
+vendor/firmware/cs35l41-dsp1-spk-prot.bin
+vendor/etc/vintf/manifest/vendor.xiaomi.hardware.vibratorfeature.service.xml
+vendor/etc/vintf/manifest/vendor.xiaomi.hardware.citsensorservice@1.1-service.xml
