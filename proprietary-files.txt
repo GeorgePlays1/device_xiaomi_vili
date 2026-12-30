@@ -7,3 +7,22 @@ vendor/lib64/hw/fingerprint.goodix.so
 vendor/lib64/hw/vendor.xiaomi.hardware.micharge@1.0-impl.so
 vendor/lib64/hw/vendor.xiaomi.hardware.misys@3.0-impl.so
 vendor/lib64/hw/vendor.xiaomi.hardware.misys@4.0-impl.so
+
+# Xiaomi DisplayFeature (vili)
+vendor/bin/hw/vendor.xiaomi.hardware.displayfeature@1.0-service
+system_ext/lib64/vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk.so
+vendor/etc/vintf/manifest_lahaina.xml
+vendor/etc/vintf/manifest/fod.xml
+vendor/etc/vintf/manifest/vendor.xiaomi.hardware.micharge@1.0.xml
+vendor/etc/vintf/manifest/vendor.xiaomi.hardware.misys@3.0.xml
+vendor/etc/vintf/manifest/vendor.xiaomi.hardware.misys@4.0.xml
+vendor/etc/vintf/manifest/vendor.xiaomi.hw.touchfeature@1.0-service.xml
+vendor/bin/hw/vendor.xiaomi.hw.touchfeature@1.0-service
+vendor/etc/init/vendor.xiaomi.hw.touchfeature@1.0-service.rc
+vendor/etc/permissions/android.hardware.touchscreen.multitouch.jazzhand.xml
+vendor/firmware/st_fts_k3s.ftb
+vendor/firmware/stm_fts_production_limits.csv
+vendor/lib64/hw/vendor.xiaomi.hw.touchfeature@1.0-impl.so
+vendor/lib64/sensors.touch.detect.so
+vendor/lib/modules/5.4-gki/fts_touch_spi_k8.ko
+vendor/lib/modules/5.4-gki/xiaomi_touch.ko
