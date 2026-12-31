@@ -7,6 +7,7 @@ module = ExtractUtilsModule(
     namespace_imports=[
         'device/xiaomi/sm8350-common',
         'vendor/xiaomi/sm8350-common',
+        'hardware/qcom-caf/common/libqti-perfd-client',
     ],
 )
 
