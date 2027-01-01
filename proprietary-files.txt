@@ -38,18 +38,12 @@ vendor/lib64/libgoodixhwfingerprint.so
 vendor/lib/libgoodixhwfingerprint.so
 vendor/lib64/libgf_ca.so
 vendor/lib/libgf_ca.so
-vendor/lib64/vendor.xiaomi.hardware.displayfeature@1.0.so
-vendor/lib/vendor.xiaomi.hardware.displayfeature@1.0.so
 vendor/lib64/vendor.xiaomi.hardware.micharge@1.0.so
 vendor/lib/vendor.xiaomi.hardware.micharge@1.0.so
 vendor/lib64/vendor.xiaomi.hardware.misys@1.0.so
 vendor/lib/vendor.xiaomi.hardware.misys@1.0.so
 vendor/lib64/vendor.xiaomi.hardware.misys@4.0.so
 vendor/lib/vendor.xiaomi.hardware.misys@4.0.so
-vendor/lib64/vendor.xiaomi.hw.touchfeature@1.0.so
-vendor/lib/vendor.xiaomi.hw.touchfeature@1.0.so
-vendor/lib64/vendor.xiaomi.hardware.fx.tunnel@1.0.so
-vendor/lib/vendor.xiaomi.hardware.fx.tunnel@1.0.so
 vendor/lib64/libcheckpid.so
 vendor/lib/libcheckpid.so
 vendor/lib64/liblogwrap_vendor.so
@@ -132,3 +126,5 @@ vendor/lib64/libcamxfacialfeatures.so
 vendor/lib/libcamxfacialfeatures.so
 vendor/lib64/libcamxfdalgo.so
 vendor/lib/libcamxfdalgo.so
+vendor/lib64/libcom.xiaomi.pluginutils.so
+vendor/lib/libcom.xiaomi.pluginutils.so

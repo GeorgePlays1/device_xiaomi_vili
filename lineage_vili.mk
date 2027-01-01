@@ -24,3 +24,8 @@ PRODUCT_MANUFACTURER := Xiaomi
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 
+
+
+# LineageOS's package check, plus two names qcom requests but sm8350 lacks
+TARGET_DISABLE_EPPE := true
+$(call enforce-product-packages-exist-internal,device/xiaomi/vili/lineage_vili.mk,product_manifest.xml rild Calendar android.hidl.memory@1.0-impl.vendor vndk_apex_snapshot_package libdisplayconfig.qti.vendor libdisplayconfig.vendor)
